@@ -6,5 +6,5 @@ Also, I've tried to think through what hooks and filters would be helpful, but I
 * All hooks and filters
 
 ### Examples
-* Adding a custom event
+* [[Adding a custom event]]
 * Adding a custom integration
